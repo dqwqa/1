@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-29T07:09:50.872Z",
-  "checkedAtBeijing": "2026-11-29 15:09:50",
+  "checkedAt": "2026-11-29T12:59:45.663Z",
+  "checkedAtBeijing": "2026-11-29 20:59:45",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-11-29-12",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-11-29-20",
     "date": "2026-11-29"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "3b16049af65484be920aa89f0ad7124ef795c379c8d732802d865e2316d71aa0",
+  "signature": "fdb7f138857636581896237c169546b55569c130e6e948b1b67d13c5776dd005",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-11-29 15:09:51",
-    "responseDate": "Sun, 29 Nov 2026 07:09:51 GMT",
+    "serverNowBeijing": "2026-11-29 20:59:46",
+    "responseDate": "Sun, 29 Nov 2026 12:59:46 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,7 +32,7 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 2,
+  "itemCount": 3,
   "items": [
     {
       "name": "好战球",
@@ -41,10 +41,16 @@
       "limit": 100
     },
     {
-      "name": "紫莲刚玉",
-      "priceRaw": "1000",
-      "price": 1000,
-      "limit": 100
+      "name": "魔力果",
+      "priceRaw": "6000",
+      "price": 6000,
+      "limit": 20
+    },
+    {
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
     }
   ],
   "matches": [],
