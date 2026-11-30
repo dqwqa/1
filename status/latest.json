@@ -1,14 +1,7 @@
 {
-  "checkedAt": "2026-11-30T14:58:59.704Z",
-  "checkedAtBeijing": "2026-11-30 22:58:59",
-  "slot": {
-    "index": 4,
-    "startHour": 20,
-    "endHour": 24,
-    "label": "20:00-24:00",
-    "key": "2026-11-30-20",
-    "date": "2026-11-30"
-  },
+  "checkedAt": "2026-11-30T21:15:16.246Z",
+  "checkedAtBeijing": "2026-12-01 05:15:16",
+  "slot": null,
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -18,29 +11,6 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "ok",
-  "signature": "e66e5e59dcf8f73f221849ed05449793bed7b556cd65b7f66c1c3fca813af353",
-  "primary": {
-    "source": "onebiji",
-    "transport": "http",
-    "serverNowBeijing": "2026-11-30 22:59:00",
-    "responseDate": "Mon, 30 Nov 2026 14:59:00 GMT",
-    "doubleReadConsistent": true
-  },
-  "sourcePolicy": {
-    "authoritativeSource": "onebiji",
-    "auxiliarySources": [],
-    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
-  },
-  "itemCount": 1,
-  "items": [
-    {
-      "name": "蓝晶碧玺",
-      "priceRaw": "1000",
-      "price": 1000,
-      "limit": 100
-    }
-  ],
-  "matches": [],
-  "notification": null
+  "status": "closed",
+  "message": "当前不在远行商人营业时间"
 }
