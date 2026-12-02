@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-02T05:40:43.831Z",
-  "checkedAtBeijing": "2026-12-02 13:40:43",
+  "checkedAt": "2026-12-02T10:15:43.857Z",
+  "checkedAtBeijing": "2026-12-02 18:15:43",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-02-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-02-16",
     "date": "2026-12-02"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "bda72f880b41eb63064c20a2a660cb45180bc7cccc903ec30b31196bad6ddafd",
+  "signature": "190f98c2dfa0d219c03529073ac16d6b43beef537d4640a2332e8976f59f689e",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-02 13:40:44",
-    "responseDate": "Wed, 02 Dec 2026 05:40:44 GMT",
+    "serverNowBeijing": "2026-12-02 18:15:44",
+    "responseDate": "Wed, 02 Dec 2026 10:15:44 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,12 +32,18 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
-      "name": "机械粉尘",
-      "priceRaw": "500",
-      "price": 500,
+      "name": "黄石榴石",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
       "limit": 100
     }
   ],
