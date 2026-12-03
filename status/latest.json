@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-03T03:29:16.348Z",
-  "checkedAtBeijing": "2026-12-03 11:29:16",
+  "checkedAt": "2026-12-03T10:07:32.527Z",
+  "checkedAtBeijing": "2026-12-03 18:07:32",
   "slot": {
-    "index": 1,
-    "startHour": 8,
-    "endHour": 12,
-    "label": "08:00-12:00",
-    "key": "2026-12-03-08",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-03-16",
     "date": "2026-12-03"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "6a291f3e1cfc84bc094d75a2f2e37150af9718861b2beb90101ad3ab8814d229",
+  "signature": "65c66b95c1ad37e6253810c930ae77403070a2ad147b50a50e616a76818d4b1f",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-03 11:29:17",
-    "responseDate": "Thu, 03 Dec 2026 03:29:17 GMT",
+    "serverNowBeijing": "2026-12-03 18:07:33",
+    "responseDate": "Thu, 03 Dec 2026 10:07:33 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,18 +32,12 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 2,
+  "itemCount": 1,
   "items": [
     {
       "name": "黄石榴石",
       "priceRaw": "1000",
       "price": 1000,
-      "limit": 100
-    },
-    {
-      "name": "武系粉尘",
-      "priceRaw": "500",
-      "price": 500,
       "limit": 100
     }
   ],
