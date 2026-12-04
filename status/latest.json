@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-03T14:35:21.600Z",
-  "checkedAtBeijing": "2026-12-03 22:35:21",
+  "checkedAt": "2026-12-04T00:58:13.830Z",
+  "checkedAtBeijing": "2026-12-04 08:58:13",
   "slot": {
-    "index": 4,
-    "startHour": 20,
-    "endHour": 24,
-    "label": "20:00-24:00",
-    "key": "2026-12-03-20",
-    "date": "2026-12-03"
+    "index": 1,
+    "startHour": 8,
+    "endHour": 12,
+    "label": "08:00-12:00",
+    "key": "2026-12-04-08",
+    "date": "2026-12-04"
   },
   "watchItems": [
     "国王球",
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "f9c2b35fddb0a51ad53863d2fcf1e9ec9c0463a63e8896db37e2759a5d1458b8",
+  "signature": "97cf81e16f527a14682cb90668eff3e77685fe50c932e059c9869800c8ceb682",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-03 22:35:22",
-    "responseDate": "Thu, 03 Dec 2026 14:35:22 GMT",
+    "serverNowBeijing": "2026-12-04 08:58:14",
+    "responseDate": "Fri, 04 Dec 2026 00:58:14 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -35,16 +35,16 @@
   "itemCount": 2,
   "items": [
     {
-      "name": "黄石榴石",
+      "name": "黑晶琉璃",
       "priceRaw": "1000",
       "price": 1000,
       "limit": 100
     },
     {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
+      "name": "光合球",
+      "priceRaw": "3000",
+      "price": 3000,
+      "limit": 100
     }
   ],
   "matches": [],
