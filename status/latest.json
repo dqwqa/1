@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-12-04T20:23:30.880Z",
-  "checkedAtBeijing": "2026-12-05 04:23:30",
-  "slot": null,
+  "checkedAt": "2026-12-05T07:30:42.463Z",
+  "checkedAtBeijing": "2026-12-05 15:30:42",
+  "slot": {
+    "index": 2,
+    "startHour": 12,
+    "endHour": 16,
+    "label": "12:00-16:00",
+    "key": "2026-12-05-12",
+    "date": "2026-12-05"
+  },
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -11,6 +18,47 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "closed",
-  "message": "当前不在远行商人营业时间"
+  "status": "ok",
+  "signature": "338c8aa8efafd33b316bf50aa6d0e676b0d9c3cebb2c981792e5c123577ae9fc",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2026-12-05 15:30:43",
+    "responseDate": "Sat, 05 Dec 2026 07:30:43 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 4,
+  "items": [
+    {
+      "name": "光合球",
+      "priceRaw": "3000",
+      "price": 3000,
+      "limit": 100
+    },
+    {
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
+    },
+    {
+      "name": "电系粉尘",
+      "priceRaw": "500",
+      "price": 500,
+      "limit": 100
+    }
+  ],
+  "matches": [],
+  "notification": null
 }
