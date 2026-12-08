@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-08T15:26:55.669Z",
+  "checkedAtBeijing": "2026-12-08 23:26:55",
+  "slot": {
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-08-20",
+    "date": "2026-12-08"
+  },
+  "watchItems": [
+    "国王球",
+    "棱镜球",
+    "镜面相框",
+    "炫彩蛋",
+    "炫彩精灵蛋",
+    "首领血脉秘药",
+    "祝福项坠"
+  ],
+  "status": "ok",
+  "signature": "32712e173b606d8c29f45177d075fa147ae9265534aa7d65dc0d971e9f27875c",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2026-12-08 23:26:56",
+    "responseDate": "Tue, 08 Dec 2026 15:26:56 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 2,
+  "items": [
+    {
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "龙系血脉秘药",
+      "priceRaw": "16w",
+      "price": 160000,
+      "limit": 3
+    }
+  ],
+  "matches": [],
+  "notification": null
+}
