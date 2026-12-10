@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-10T02:30:10.479Z",
-  "checkedAtBeijing": "2026-12-10 10:30:10",
+  "checkedAt": "2026-12-10T14:18:10.139Z",
+  "checkedAtBeijing": "2026-12-10 22:18:10",
   "slot": {
-    "index": 1,
-    "startHour": 8,
-    "endHour": 12,
-    "label": "08:00-12:00",
-    "key": "2026-12-10-08",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-10-20",
     "date": "2026-12-10"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "529ba4d7de5fff462d5b2352faf9ab8013c95b4e0eebafbe5a6adb6d1a942f16",
+  "signature": "283bf136c2507003fd07e420b86a3ab0b9252b7b6a365ef4b7bdea8764bbcf13",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-10 10:30:11",
-    "responseDate": "Thu, 10 Dec 2026 02:30:11 GMT",
+    "serverNowBeijing": "2026-12-10 22:18:10",
+    "responseDate": "Thu, 10 Dec 2026 14:18:11 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,13 +32,19 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
-      "name": "武系粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
+      "name": "魔力果",
+      "priceRaw": "6000",
+      "price": 6000,
+      "limit": 20
+    },
+    {
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
     }
   ],
   "matches": [],
