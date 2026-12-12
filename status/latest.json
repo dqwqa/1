@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-12T05:15:18.791Z",
-  "checkedAtBeijing": "2026-12-12 13:15:18",
+  "checkedAt": "2026-12-12T14:41:11.831Z",
+  "checkedAtBeijing": "2026-12-12 22:41:11",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-12-12",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-12-20",
     "date": "2026-12-12"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "468483d866a896d2767c5dbecba7edfe8117e4fdc19707abf56be1d08cf9b20e",
+  "signature": "791287553949b39e0af083d1f6dcd24d377953ec5b7befc46585ea01446e974c",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-12 13:15:20",
-    "responseDate": "Sat, 12 Dec 2026 05:15:20 GMT",
+    "serverNowBeijing": "2026-12-12 22:41:12",
+    "responseDate": "Sat, 12 Dec 2026 14:41:12 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,7 +32,7 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 3,
+  "itemCount": 4,
   "items": [
     {
       "name": "网兜球",
@@ -44,6 +44,12 @@
       "name": "淘沙球",
       "priceRaw": "3000",
       "price": 3000,
+      "limit": 100
+    },
+    {
+      "name": "黑晶琉璃",
+      "priceRaw": "1000",
+      "price": 1000,
       "limit": 100
     },
     {
