@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-13T03:58:51.009Z",
-  "checkedAtBeijing": "2026-12-13 11:58:51",
+  "checkedAt": "2026-12-13T13:12:57.885Z",
+  "checkedAtBeijing": "2026-12-13 21:12:57",
   "slot": {
-    "index": 1,
-    "startHour": 8,
-    "endHour": 12,
-    "label": "08:00-12:00",
-    "key": "2026-12-13-08",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-13-20",
     "date": "2026-12-13"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "c697e7043f6ee951320ac9a1e0536f3301fec71095ca5022135e85639ce5b9bc",
+  "signature": "7c9865825f3fb39df551d9d81a270ed9e05c0b6b17598ec1ab76b86253ee4a33",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-13 11:58:52",
-    "responseDate": "Sun, 13 Dec 2026 03:58:52 GMT",
+    "serverNowBeijing": "2026-12-13 21:12:58",
+    "responseDate": "Sun, 13 Dec 2026 13:12:59 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -47,10 +47,10 @@
       "limit": 100
     },
     {
-      "name": "神奇的蛋",
-      "priceRaw": "36000",
-      "price": 36000,
-      "limit": 5
+      "name": "紫莲刚玉",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
     }
   ],
   "matches": [],
