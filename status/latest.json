@@ -1,14 +1,7 @@
 {
-  "checkedAt": "2026-12-14T13:52:46.316Z",
-  "checkedAtBeijing": "2026-12-14 21:52:46",
-  "slot": {
-    "index": 4,
-    "startHour": 20,
-    "endHour": 24,
-    "label": "20:00-24:00",
-    "key": "2026-12-14-20",
-    "date": "2026-12-14"
-  },
+  "checkedAt": "2026-12-14T20:30:05.424Z",
+  "checkedAtBeijing": "2026-12-15 04:30:05",
+  "slot": null,
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -18,35 +11,6 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "ok",
-  "signature": "7f6593bd797a53997e9781bd40eb1b85979eb87673b2c3fef13d8dd7177a0f24",
-  "primary": {
-    "source": "onebiji",
-    "transport": "http",
-    "serverNowBeijing": "2026-12-14 21:52:47",
-    "responseDate": "Mon, 14 Dec 2026 13:52:47 GMT",
-    "doubleReadConsistent": true
-  },
-  "sourcePolicy": {
-    "authoritativeSource": "onebiji",
-    "auxiliarySources": [],
-    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
-  },
-  "itemCount": 2,
-  "items": [
-    {
-      "name": "武系血脉秘药",
-      "priceRaw": "16w",
-      "price": 160000,
-      "limit": 3
-    },
-    {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
-    }
-  ],
-  "matches": [],
-  "notification": null
+  "status": "closed",
+  "message": "当前不在远行商人营业时间"
 }
