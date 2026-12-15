@@ -1,14 +1,7 @@
 {
-  "checkedAt": "2026-12-15T09:35:16.150Z",
-  "checkedAtBeijing": "2026-12-15 17:35:16",
-  "slot": {
-    "index": 3,
-    "startHour": 16,
-    "endHour": 20,
-    "label": "16:00-20:00",
-    "key": "2026-12-15-16",
-    "date": "2026-12-15"
-  },
+  "checkedAt": "2026-12-15T19:26:26.826Z",
+  "checkedAtBeijing": "2026-12-16 03:26:26",
+  "slot": null,
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -18,41 +11,6 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "ok",
-  "signature": "91f6f755715c09ed8c2d9bcba88a668729dd8837aa53272ef6d6a31bf330297c",
-  "primary": {
-    "source": "onebiji",
-    "transport": "http",
-    "serverNowBeijing": "2026-12-15 17:35:17",
-    "responseDate": "Tue, 15 Dec 2026 09:35:17 GMT",
-    "doubleReadConsistent": true
-  },
-  "sourcePolicy": {
-    "authoritativeSource": "onebiji",
-    "auxiliarySources": [],
-    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
-  },
-  "itemCount": 3,
-  "items": [
-    {
-      "name": "神奇的蛋",
-      "priceRaw": "36000",
-      "price": 36000,
-      "limit": 5
-    },
-    {
-      "name": "冰系粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
-    },
-    {
-      "name": "机械粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
-    }
-  ],
-  "matches": [],
-  "notification": null
+  "status": "closed",
+  "message": "当前不在远行商人营业时间"
 }
