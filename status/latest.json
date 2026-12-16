@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-12-15T19:26:26.826Z",
-  "checkedAtBeijing": "2026-12-16 03:26:26",
-  "slot": null,
+  "checkedAt": "2026-12-16T00:04:33.430Z",
+  "checkedAtBeijing": "2026-12-16 08:04:33",
+  "slot": {
+    "index": 1,
+    "startHour": 8,
+    "endHour": 12,
+    "label": "08:00-12:00",
+    "key": "2026-12-16-08",
+    "date": "2026-12-16"
+  },
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -11,6 +18,35 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "closed",
-  "message": "当前不在远行商人营业时间"
+  "status": "ok",
+  "signature": "ac41ec4e9ccf035ac4354617e7a3d2e38dae45a8a9a5b54c15578b707a424955",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2026-12-16 08:04:34",
+    "responseDate": "Wed, 16 Dec 2026 00:04:34 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 2,
+  "items": [
+    {
+      "name": "黄石榴石",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "普通粉尘",
+      "priceRaw": "500",
+      "price": 500,
+      "limit": 100
+    }
+  ],
+  "matches": [],
+  "notification": null
 }
