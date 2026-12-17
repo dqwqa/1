@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T05:39:58.604Z",
-  "checkedAtBeijing": "2026-12-17 13:39:58",
+  "checkedAt": "2026-12-17T10:48:49.315Z",
+  "checkedAtBeijing": "2026-12-17 18:48:49",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-17-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-17-16",
     "date": "2026-12-17"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "f3f99b218c2f02361c8493b03cab35f9adf955d6ccbe57cd894a921a410764b5",
+  "signature": "f9c2b35fddb0a51ad53863d2fcf1e9ec9c0463a63e8896db37e2759a5d1458b8",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-17 13:39:59",
-    "responseDate": "Thu, 17 Dec 2026 05:39:59 GMT",
+    "serverNowBeijing": "2026-12-17 18:48:50",
+    "responseDate": "Thu, 17 Dec 2026 10:48:50 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -35,7 +35,7 @@
   "itemCount": 2,
   "items": [
     {
-      "name": "紫莲刚玉",
+      "name": "黄石榴石",
       "priceRaw": "1000",
       "price": 1000,
       "limit": 100
