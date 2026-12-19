@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-19T09:54:24.541Z",
-  "checkedAtBeijing": "2026-12-19 17:54:24",
+  "checkedAt": "2026-12-19T14:01:12.936Z",
+  "checkedAtBeijing": "2026-12-19 22:01:12",
   "slot": {
-    "index": 3,
-    "startHour": 16,
-    "endHour": 20,
-    "label": "16:00-20:00",
-    "key": "2026-12-19-16",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-19-20",
     "date": "2026-12-19"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "98b9a8be02e5e776735d79b2bc31b72413c12127e3a359f292eb9f8cb0c22e75",
+  "signature": "af951c75452a3ef13e7773b1b442c5c857cdbfdf3513d7d5023459cba5451643",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-19 17:54:25",
-    "responseDate": "Sat, 19 Dec 2026 09:54:25 GMT",
+    "serverNowBeijing": "2026-12-19 22:01:14",
+    "responseDate": "Sat, 19 Dec 2026 14:01:14 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -41,16 +41,16 @@
       "limit": 200
     },
     {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
     },
     {
-      "name": "冰系粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
+      "name": "幽系血脉秘药",
+      "priceRaw": "16w",
+      "price": 160000,
+      "limit": 3
     }
   ],
   "matches": [],
