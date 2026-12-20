@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-20T04:47:19.162Z",
-  "checkedAtBeijing": "2026-12-20 12:47:19",
+  "checkedAt": "2026-12-20T09:57:14.073Z",
+  "checkedAtBeijing": "2026-12-20 17:57:14",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-20-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-20-16",
     "date": "2026-12-20"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "31ad7f0eee0d9f82543d8caae8491d5a81b3cd0a8642d3ee738a353a9416b07c",
+  "signature": "1d17696b75c508f514c436fe1fbe483372f0c0445592ed5e584b927d1bef34bb",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-20 12:47:20",
-    "responseDate": "Sun, 20 Dec 2026 04:47:20 GMT",
+    "serverNowBeijing": "2026-12-20 17:57:15",
+    "responseDate": "Sun, 20 Dec 2026 09:57:15 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,7 +32,7 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 2,
+  "itemCount": 4,
   "items": [
     {
       "name": "调温球",
@@ -41,10 +41,22 @@
       "limit": 200
     },
     {
-      "name": "翼系血脉秘药",
-      "priceRaw": "16w",
-      "price": 160000,
-      "limit": 3
+      "name": "黑晶琉璃",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "武系粉尘",
+      "priceRaw": "500",
+      "price": 500,
+      "limit": 100
     }
   ],
   "matches": [],
