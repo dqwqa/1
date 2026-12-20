@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-20T09:57:14.073Z",
-  "checkedAtBeijing": "2026-12-20 17:57:14",
+  "checkedAt": "2026-12-20T14:22:06.564Z",
+  "checkedAtBeijing": "2026-12-20 22:22:06",
   "slot": {
-    "index": 3,
-    "startHour": 16,
-    "endHour": 20,
-    "label": "16:00-20:00",
-    "key": "2026-12-20-16",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-20-20",
     "date": "2026-12-20"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "1d17696b75c508f514c436fe1fbe483372f0c0445592ed5e584b927d1bef34bb",
+  "signature": "85fbab6b40275b928875ef5fd9807b6f3fa049e24662e47183598ca7fe60dc73",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-20 17:57:15",
-    "responseDate": "Sun, 20 Dec 2026 09:57:15 GMT",
+    "serverNowBeijing": "2026-12-20 22:22:07",
+    "responseDate": "Sun, 20 Dec 2026 14:22:07 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,7 +32,7 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 4,
+  "itemCount": 3,
   "items": [
     {
       "name": "调温球",
@@ -41,22 +41,16 @@
       "limit": 200
     },
     {
-      "name": "黑晶琉璃",
+      "name": "紫莲刚玉",
       "priceRaw": "1000",
       "price": 1000,
       "limit": 100
     },
     {
-      "name": "蓝晶碧玺",
-      "priceRaw": "1000",
-      "price": 1000,
-      "limit": 100
-    },
-    {
-      "name": "武系粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
     }
   ],
   "matches": [],
