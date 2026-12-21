@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-12-20T16:55:39.482Z",
-  "checkedAtBeijing": "2026-12-21 00:55:39",
-  "slot": null,
+  "checkedAt": "2026-12-21T05:20:53.805Z",
+  "checkedAtBeijing": "2026-12-21 13:20:53",
+  "slot": {
+    "index": 2,
+    "startHour": 12,
+    "endHour": 16,
+    "label": "12:00-16:00",
+    "key": "2026-12-21-12",
+    "date": "2026-12-21"
+  },
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -11,6 +18,41 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "closed",
-  "message": "当前不在远行商人营业时间"
+  "status": "ok",
+  "signature": "a8e9bba861ddeeee00bda3b7554bea3ccc67260ca310c98337ad417ee876a082",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2026-12-21 13:20:54",
+    "responseDate": "Mon, 21 Dec 2026 05:20:54 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 3,
+  "items": [
+    {
+      "name": "黄石榴石",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "蓝晶碧玺",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "地系血脉秘药",
+      "priceRaw": "16w",
+      "price": 160000,
+      "limit": 3
+    }
+  ],
+  "matches": [],
+  "notification": null
 }
