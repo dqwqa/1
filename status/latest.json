@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-22T06:34:54.833Z",
-  "checkedAtBeijing": "2026-12-22 14:34:54",
+  "checkedAt": "2026-12-22T11:03:21.806Z",
+  "checkedAtBeijing": "2026-12-22 19:03:21",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-22-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-22-16",
     "date": "2026-12-22"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "ec3d331f17cc1cd62fd7deb0878ccdc713809af15c31cd25b53a74f599e6585a",
+  "signature": "3fd2440674dca56439509d8c8b54781787071e87b461566e02e562477ebf86e7",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-22 14:34:55",
-    "responseDate": "Tue, 22 Dec 2026 06:34:55 GMT",
+    "serverNowBeijing": "2026-12-22 19:03:22",
+    "responseDate": "Tue, 22 Dec 2026 11:03:22 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -35,10 +35,10 @@
   "itemCount": 1,
   "items": [
     {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
     }
   ],
   "matches": [],
