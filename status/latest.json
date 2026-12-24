@@ -1,14 +1,7 @@
 {
-  "checkedAt": "2026-12-24T15:37:44.683Z",
-  "checkedAtBeijing": "2026-12-24 23:37:44",
-  "slot": {
-    "index": 4,
-    "startHour": 20,
-    "endHour": 24,
-    "label": "20:00-24:00",
-    "key": "2026-12-24-20",
-    "date": "2026-12-24"
-  },
+  "checkedAt": "2026-12-24T18:22:54.353Z",
+  "checkedAtBeijing": "2026-12-25 02:22:54",
+  "slot": null,
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -18,35 +11,6 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "ok",
-  "signature": "2fdedaf6bb74d08e2a6fc9b3c42ce54492dbdb26853bb470b94f4ed9d007dcfe",
-  "primary": {
-    "source": "onebiji",
-    "transport": "http",
-    "serverNowBeijing": "2026-12-24 23:37:45",
-    "responseDate": "Thu, 24 Dec 2026 15:37:46 GMT",
-    "doubleReadConsistent": true
-  },
-  "sourcePolicy": {
-    "authoritativeSource": "onebiji",
-    "auxiliarySources": [],
-    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
-  },
-  "itemCount": 2,
-  "items": [
-    {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
-    },
-    {
-      "name": "电系粉尘",
-      "priceRaw": "500",
-      "price": 500,
-      "limit": 100
-    }
-  ],
-  "matches": [],
-  "notification": null
+  "status": "closed",
+  "message": "当前不在远行商人营业时间"
 }
