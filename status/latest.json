@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T05:46:49.911Z",
-  "checkedAtBeijing": "2026-12-25 13:46:49",
+  "checkedAt": "2026-12-25T11:21:48.358Z",
+  "checkedAtBeijing": "2026-12-25 19:21:48",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-25-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-25-16",
     "date": "2026-12-25"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "80aff663e91b8e78bd7860236f6e01110362fa74e275847b574c9f0aa23058cf",
+  "signature": "2a0b79783afe28425256695ebdd70f6b6fe54f37befbbec42331bd3bf272eec2",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-25 13:46:50",
-    "responseDate": "Fri, 25 Dec 2026 05:46:51 GMT",
+    "serverNowBeijing": "2026-12-25 19:21:49",
+    "responseDate": "Fri, 25 Dec 2026 11:21:49 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -47,16 +47,16 @@
       "limit": 100
     },
     {
-      "name": "黄石榴石",
+      "name": "黑晶琉璃",
       "priceRaw": "1000",
       "price": 1000,
       "limit": 100
     },
     {
-      "name": "电系血脉秘药",
-      "priceRaw": "16w",
-      "price": 160000,
-      "limit": 3
+      "name": "紫莲刚玉",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
     },
     {
       "name": "魔力果",
