@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-25T11:21:48.358Z",
-  "checkedAtBeijing": "2026-12-25 19:21:48",
+  "checkedAt": "2026-12-25T15:38:14.402Z",
+  "checkedAtBeijing": "2026-12-25 23:38:14",
   "slot": {
-    "index": 3,
-    "startHour": 16,
-    "endHour": 20,
-    "label": "16:00-20:00",
-    "key": "2026-12-25-16",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-25-20",
     "date": "2026-12-25"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "2a0b79783afe28425256695ebdd70f6b6fe54f37befbbec42331bd3bf272eec2",
+  "signature": "ef9236ea4c26e231dce095f80d48129a728f99b5690fcd86c95590d9882589d3",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-25 19:21:49",
-    "responseDate": "Fri, 25 Dec 2026 11:21:49 GMT",
+    "serverNowBeijing": "2026-12-25 23:38:15",
+    "responseDate": "Fri, 25 Dec 2026 15:38:15 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -47,22 +47,22 @@
       "limit": 100
     },
     {
-      "name": "黑晶琉璃",
-      "priceRaw": "1000",
-      "price": 1000,
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
+    },
+    {
+      "name": "武系粉尘",
+      "priceRaw": "500",
+      "price": 500,
       "limit": 100
     },
     {
-      "name": "紫莲刚玉",
-      "priceRaw": "1000",
-      "price": 1000,
+      "name": "翼系粉尘",
+      "priceRaw": "500",
+      "price": 500,
       "limit": 100
-    },
-    {
-      "name": "魔力果",
-      "priceRaw": "6000",
-      "price": 6000,
-      "limit": 20
     }
   ],
   "matches": [],
