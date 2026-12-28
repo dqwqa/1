@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-28T06:03:18.959Z",
-  "checkedAtBeijing": "2026-12-28 14:03:18",
+  "checkedAt": "2026-12-28T12:50:55.265Z",
+  "checkedAtBeijing": "2026-12-28 20:50:55",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-28-12",
+    "index": 4,
+    "startHour": 20,
+    "endHour": 24,
+    "label": "20:00-24:00",
+    "key": "2026-12-28-20",
     "date": "2026-12-28"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "9e6c698794e71105bcf1996634386ff4e6f87717b7e94cdf37687639a201cf0e",
+  "signature": "224506af0c32a77a5ecde0b76a94799f00767c83392aab5cd08d68bbca5106b2",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-28 14:03:19",
-    "responseDate": "Mon, 28 Dec 2026 06:03:19 GMT",
+    "serverNowBeijing": "2026-12-28 20:50:56",
+    "responseDate": "Mon, 28 Dec 2026 12:50:56 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,10 +32,22 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
     {
-      "name": "冰系粉尘",
+      "name": "紫莲刚玉",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
+    },
+    {
+      "name": "幻系粉尘",
       "priceRaw": "500",
       "price": 500,
       "limit": 100
