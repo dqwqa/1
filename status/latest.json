@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-12-29T19:40:19.090Z",
-  "checkedAtBeijing": "2026-12-30 03:40:19",
-  "slot": null,
+  "checkedAt": "2026-12-30T06:01:43.772Z",
+  "checkedAtBeijing": "2026-12-30 14:01:43",
+  "slot": {
+    "index": 2,
+    "startHour": 12,
+    "endHour": 16,
+    "label": "12:00-16:00",
+    "key": "2026-12-30-12",
+    "date": "2026-12-30"
+  },
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -11,6 +18,29 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "closed",
-  "message": "当前不在远行商人营业时间"
+  "status": "ok",
+  "signature": "c05f52c52e45a0225ce4b8befd594d85589b954a2f75d1db005620e7634e4e17",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2026-12-30 14:01:44",
+    "responseDate": "Wed, 30 Dec 2026 06:01:44 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 1,
+  "items": [
+    {
+      "name": "紫莲刚玉",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    }
+  ],
+  "matches": [],
+  "notification": null
 }
