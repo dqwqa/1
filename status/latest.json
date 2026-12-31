@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-31T06:02:15.977Z",
-  "checkedAtBeijing": "2026-12-31 14:02:15",
+  "checkedAt": "2026-12-31T11:58:03.592Z",
+  "checkedAtBeijing": "2026-12-31 19:58:03",
   "slot": {
-    "index": 2,
-    "startHour": 12,
-    "endHour": 16,
-    "label": "12:00-16:00",
-    "key": "2026-12-31-12",
+    "index": 3,
+    "startHour": 16,
+    "endHour": 20,
+    "label": "16:00-20:00",
+    "key": "2026-12-31-16",
     "date": "2026-12-31"
   },
   "watchItems": [
@@ -19,12 +19,12 @@
     "祝福项坠"
   ],
   "status": "ok",
-  "signature": "9bc467838573a57e596947c006daa40f43e5f4f3f8cdeb53985f51190b2ff41d",
+  "signature": "f19808b632eabef73d0140784fd7cc67d5f43bc01a5c60f889f1c5bebad33561",
   "primary": {
     "source": "onebiji",
     "transport": "http",
-    "serverNowBeijing": "2026-12-31 14:02:16",
-    "responseDate": "Thu, 31 Dec 2026 06:02:16 GMT",
+    "serverNowBeijing": "2026-12-31 19:58:04",
+    "responseDate": "Thu, 31 Dec 2026 11:58:04 GMT",
     "doubleReadConsistent": true
   },
   "sourcePolicy": {
@@ -32,25 +32,19 @@
     "auxiliarySources": [],
     "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
   },
-  "itemCount": 3,
+  "itemCount": 2,
   "items": [
+    {
+      "name": "黑晶琉璃",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
     {
       "name": "蓝晶碧玺",
       "priceRaw": "1000",
       "price": 1000,
       "limit": 100
-    },
-    {
-      "name": "紫莲刚玉",
-      "priceRaw": "1000",
-      "price": 1000,
-      "limit": 100
-    },
-    {
-      "name": "奇异血脉秘药",
-      "priceRaw": "16w",
-      "price": 160000,
-      "limit": 3
     }
   ],
   "matches": [],
