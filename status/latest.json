@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2027-01-01T19:30:30.526Z",
-  "checkedAtBeijing": "2027-01-02 03:30:30",
-  "slot": null,
+  "checkedAt": "2027-01-02T05:54:31.268Z",
+  "checkedAtBeijing": "2027-01-02 13:54:31",
+  "slot": {
+    "index": 2,
+    "startHour": 12,
+    "endHour": 16,
+    "label": "12:00-16:00",
+    "key": "2027-01-02-12",
+    "date": "2027-01-02"
+  },
   "watchItems": [
     "国王球",
     "棱镜球",
@@ -11,6 +18,47 @@
     "首领血脉秘药",
     "祝福项坠"
   ],
-  "status": "closed",
-  "message": "当前不在远行商人营业时间"
+  "status": "ok",
+  "signature": "10403a8cc9b484dea6b6a6c8f78f6a824713c7aae7863a3dab7c928d269402f8",
+  "primary": {
+    "source": "onebiji",
+    "transport": "http",
+    "serverNowBeijing": "2027-01-02 13:54:32",
+    "responseDate": "Sat, 02 Jan 2027 05:54:32 GMT",
+    "doubleReadConsistent": true
+  },
+  "sourcePolicy": {
+    "authoritativeSource": "onebiji",
+    "auxiliarySources": [],
+    "note": "仅使用好游快爆实时商品卡片；未调用任何辅助数据源"
+  },
+  "itemCount": 4,
+  "items": [
+    {
+      "name": "调温球",
+      "priceRaw": "3000",
+      "price": 3000,
+      "limit": 200
+    },
+    {
+      "name": "黑晶琉璃",
+      "priceRaw": "1000",
+      "price": 1000,
+      "limit": 100
+    },
+    {
+      "name": "神奇的蛋",
+      "priceRaw": "36000",
+      "price": 36000,
+      "limit": 5
+    },
+    {
+      "name": "火系粉尘",
+      "priceRaw": "500",
+      "price": 500,
+      "limit": 100
+    }
+  ],
+  "matches": [],
+  "notification": null
 }
